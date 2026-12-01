@@ -1,0 +1,7 @@
+# Os vetores de teste trazem segredos inventados, usados só para conferir a assinatura dos webhooks.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "segredos inventados dos vetores de teste"
+paths = ['''^testdata/webhook-vectors\.json$''']
