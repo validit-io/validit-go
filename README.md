@@ -77,6 +77,6 @@ Os segredos em `testdata/webhook-vectors.json` são de teste, inventados para co
 
 Este SDK é de **código disponível, não aberto**. Você pode ler o código e usá-lo para integrar a sua aplicação à validit. **Não é permitido** modificar, redistribuir, espelhar, vender nem usar para criar serviço concorrente. O texto completo, em português e inglês, está em [LICENSE](LICENSE).
 
-A plataforma validit é proprietária, e o nome e a marca validit não são licenciados. Veja também [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md).
+A plataforma validit é proprietária, e o nome e a marca validit pertencem ao titular e não são licenciados. Veja também [NOTICE](NOTICE) e [CONTRIBUTING.md](CONTRIBUTING.md).
 
-<sub>© 2026 validit. Todos os direitos reservados.</sub>
+<sub>© 2026 Cadu Bezerra ([@ocadubezerra](https://github.com/ocadubezerra)). Todos os direitos reservados. validit é marca de seu titular.</sub>

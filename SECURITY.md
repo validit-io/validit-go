@@ -33,7 +33,7 @@ Não prometemos prazo contratual para a correção; priorizamos pela gravidade e
 - Não vaze, venda nem divulgue a falha antes da correção. Dê prazo razoável.
 - Não use a falha para mais do que o necessário para demonstrá-la.
 
-Quem segue estas regras e age de boa-fé não sofrerá ação da validit por causa do teste.
+Quem segue estas regras e age de boa-fé não sofrerá ação do titular da validit por causa do teste.
 
 ## Escopo
 

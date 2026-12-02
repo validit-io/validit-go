@@ -1,6 +1,6 @@
 # Contribuições
 
-Este repositório é de **código disponível, não aberto**, e a validit **não aceita contribuições externas de código**. A licença completa está em [LICENSE](LICENSE).
+Este repositório é de **código disponível, não aberto**, e o titular **não aceita contribuições externas de código**. A licença completa está em [LICENSE](LICENSE).
 
 O que ajuda:
 
