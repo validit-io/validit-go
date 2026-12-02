@@ -1,0 +1,42 @@
+name: Bug no SDK
+description: Algo no SDK não funciona como a documentação diz.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esta issue é pública. Não escreva chaves, segredos, documentos nem dados de clientes. Falha de segurança: use o relato privado.
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu
+      description: O que fez, o que esperava e o que veio. Cole o erro sem chaves nem dados pessoais.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para repetir
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versão ou commit
+    validations:
+      required: true
+  - type: input
+    id: go
+    attributes:
+      label: Versão do Go e sistema
+      placeholder: go1.26, Linux
+  - type: input
+    id: request
+    attributes:
+      label: request-id da resposta da API
+  - type: checkboxes
+    id: check
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: Não há chaves, segredos, documentos nem dados de clientes neste texto.
+          required: true

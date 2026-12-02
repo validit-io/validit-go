@@ -4,7 +4,7 @@ A segurança da **validit** e dos dados de quem a usa é prioridade. Obrigado po
 
 ## Como relatar uma falha
 
-Escreva para **admin@validit.io** com o assunto **"Segurança"**. O endereço também está em <https://validit.io/.well-known/security.txt>.
+Use o formulário em <https://validit.io/reportar/?tipo=seguranca> (dá para enviar sem se identificar) ou escreva para **seguranca@validit.io**. O endereço também está em <https://validit.io/.well-known/security.txt>.
 
 **Não abra issue, pull request nem discussão pública com detalhes da falha.** Se a aba **Security** deste repositório mostrar o botão **Report a vulnerability**, também pode usá-lo.
 
@@ -21,7 +21,7 @@ Não inclua dados pessoais de terceiros, senhas nem chaves de uso real.
 
 1. Confirmamos o recebimento e avaliamos a gravidade.
 2. Corrigimos e testamos antes de qualquer divulgação.
-3. Avisamos quando a correção estiver publicada e, se Você quiser, damos o crédito.
+3. Avisamos quando a correção estiver publicada e, se Você quiser, damos o crédito. Não há recompensa em dinheiro.
 
 Não prometemos prazo contratual para a correção; priorizamos pela gravidade e pelo risco aos dados.
 
@@ -30,7 +30,7 @@ Não prometemos prazo contratual para a correção; priorizamos pela gravidade e
 - Use somente contas e dados seus, no ambiente de testes (Sandbox).
 - Não acesse, altere nem apague dados de outras pessoas ou empresas. Se isso acontecer sem querer, pare e avise.
 - Não faça testes de carga, negação de serviço, engenharia social, phishing nem ataques físicos.
-- Não vaze, venda nem divulgue a falha antes da correção. Dê prazo razoável.
+- Não vaze, venda nem divulgue a falha antes da correção. O prazo combinado para divulgar é de 90 dias após o relato, ou antes se a correção sair.
 - Não use a falha para mais do que o necessário para demonstrá-la.
 
 Quem segue estas regras e age de boa-fé não sofrerá ação do titular da validit por causa do teste.
