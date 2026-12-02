@@ -1,4 +1,13 @@
 SDK Go da validit
-Copyright 2026 validit
+Copyright 2026 validit. Todos os direitos reservados.
+
+Licença: veja o arquivo LICENSE (validit Use License 1.0, código disponível, não aberto).
 
 O nome, o logotipo e a marca validit não são licenciados por este repositório.
+
+Histórico de licença: as primeiras cópias públicas deste repositório, obtidas até 01/12/2026,
+foram distribuídas sob a licença Apache-2.0. Quem obteve essas cópias mantém os direitos
+que aquela licença deu sobre elas. As versões publicadas a partir de 01/12/2026 seguem
+exclusivamente o arquivo LICENSE.
+
+Componentes de terceiros, quando houver, seguem as próprias licenças.

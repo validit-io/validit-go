@@ -1,202 +1,118 @@
+# Licença de Uso validit — SDK
 
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+**Versão 1.0 · SPDX: `LicenseRef-validit-SDK-1.0`**
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+> Código disponível para consulta e integração. **Não é uma licença de código aberto.**
 
-   1. Definitions.
+Copyright © 2026 validit. Todos os direitos reservados.
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+Ao baixar, copiar ou usar este SDK, Você concorda com os termos abaixo. Se não concordar, não o use.
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+## 1. Definições
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+- **Software**: o código-fonte, a documentação e os demais arquivos deste repositório, em original ou modificado.
+- **validit**: a titular dos direitos sobre o Software e sobre a Plataforma.
+- **Plataforma**: a API, o console e os serviços da validit.
+- **Termos**: os termos de uso da Plataforma, em <https://validit.io/termos/>.
+- **Você**: a pessoa ou a empresa que usa o Software.
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+## 2. O que Você pode fazer
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+A validit concede a Você uma licença limitada, pessoal, não exclusiva, intransferível, revogável e sem direito de sublicenciar para:
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+1. baixar e ler o código;
+2. compilar e executar o Software **unicamente** para integrar uma aplicação sua à Plataforma;
+3. manter uma cópia de segurança para esse mesmo uso.
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+Tudo isso só vale enquanto Você tiver conta ativa na Plataforma e cumprir os Termos.
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+## 3. O que Você não pode fazer
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+Sem autorização escrita da validit, é proibido:
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+1. **modificar**, adaptar, traduzir ou criar obras derivadas do Software, exceto um ajuste local mínimo, privado e não distribuído, estritamente necessário para compilar ou executar o Software na sua aplicação;
+2. **copiar, publicar, distribuir, espelhar ou hospedar** o Software, original ou modificado, em repositório, registro de pacotes, site, imagem de contêiner ou qualquer outro meio;
+3. **vender, alugar, licenciar, sublicenciar, ceder ou explorar comercialmente** o Software, ou incluí-lo, como biblioteca, SDK ou componente, em produto ou serviço oferecido a terceiros (usá-lo dentro da sua própria aplicação autorizada não é isso);
+4. usar o código do Software para criar, treinar, comparar ou operar um serviço que **concorra** com a Plataforma, ou para acessá-la de modo que contorne limites, autenticação, cobrança ou controles de segurança;
+5. **remover ou alterar** avisos de direitos autorais, de marca ou de licença;
+6. usar o Software para **treinar, ajustar ou avaliar modelos de inteligência artificial**, ou para montar bases de dados de código.
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+## 4. Cópias (forks) no GitHub
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+Os termos do GitHub permitem ver e copiar (fork) repositórios públicos dentro do próprio GitHub. Essa possibilidade técnica **não amplia esta licença**: um fork serve apenas para visualização e para propor correções à validit por pull request.
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+## 5. Contribuições
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
+Não aceitamos contribuições externas de código. Se Você enviar algo mesmo assim (pull request, issue, trecho de código), concede à validit uma licença perpétua, mundial, gratuita, irrevogável e sublicenciável para usar, modificar e distribuir o material, e declara ter o direito de fazê-lo. A validit não tem obrigação de aceitar nem de responder.
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+## 6. Marca
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+Esta licença não concede nenhum direito sobre o nome, o logotipo e a marca validit.
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+## 7. Titularidade
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+O Software é protegido pela legislação de direitos autorais e de programas de computador (Leis 9.610/1998 e 9.609/1998) e por tratados internacionais. Todos os direitos que não foram concedidos expressamente ficam reservados à validit.
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+## 8. Sem garantia
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+O Software é fornecido **no estado em que se encontra**, sem garantia de qualquer tipo, na máxima extensão permitida pela lei. A API v1 está em prévia fechada e pode mudar.
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+## 9. Limitação de responsabilidade
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+Na máxima extensão permitida pela lei, a validit não responde por danos indiretos, lucros cessantes ou perda de dados decorrentes do uso do Software. Nada aqui limita uma responsabilidade que a lei não permita limitar.
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+## 10. Vigência e rescisão
 
-   END OF TERMS AND CONDITIONS
+Esta licença vale até ser rescindida. Ela termina automaticamente se Você violar qualquer cláusula ou se o seu acordo com a Plataforma terminar. Ao terminar, Você deve parar de usar o Software e apagar todas as cópias. As cláusulas 3 a 11 continuam valendo depois da rescisão.
 
-   APPENDIX: How to apply the Apache License to your work.
+## 11. Lei e foro
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+Esta licença é regida pela lei brasileira. Fica eleito o foro da comarca da sede da validit, ressalvado o foro do consumidor quando a lei o impuser.
 
-   Copyright [yyyy] [name of copyright owner]
+## 12. Autorização e contato
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+Para pedir autorização para algo que esta licença proíbe, escreva para **admin@validit.io**.
 
-       http://www.apache.org/licenses/LICENSE-2.0
+---
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+# English version (courtesy translation; the Portuguese text prevails)
+
+**validit Use License — SDK · Version 1.0 · SPDX: `LicenseRef-validit-SDK-1.0`**
+
+> Source-available for reading and integration. **This is not an open-source license.**
+
+Copyright © 2026 validit. All rights reserved.
+
+**1. Definitions.** "Software" is the source code, documentation and other files of this repository, original or modified. "validit" holds the rights in the Software and the Platform (API, console and services). "Terms" are the Platform terms of use at <https://validit.io/termos/>. "You" is the person or company using the Software.
+
+**2. Grant.** validit grants You a limited, personal, non-exclusive, non-transferable, revocable, non-sublicensable license to:
+1. download and read the code;
+2. build and run the Software **solely** to integrate Your own application with the Platform;
+3. keep a backup copy for that same use.
+This applies only while You hold an active Platform account and comply with the Terms.
+
+**3. Restrictions.** Without validit's written permission, You may not:
+1. **modify**, adapt, translate or create derivative works of the Software, except a minimal local, private, undistributed adjustment strictly necessary to build or run it in Your application;
+2. **copy, publish, distribute, mirror or host** the Software, original or modified, in any repository, package registry, website, container image or other medium;
+3. **sell, rent, license, sublicense, assign or otherwise commercially exploit** the Software, or bundle it as a library, SDK or component in a product or service offered to third parties (using it inside Your own authorized application is not that);
+4. use the Software's code to build, train, benchmark or operate a service that **competes** with the Platform, or to access the Platform in a way that bypasses its limits, authentication, billing or security controls;
+5. **remove or alter** copyright, trademark or license notices;
+6. use the Software to **train, fine-tune or evaluate AI models**, or to build code datasets.
+
+**4. GitHub forks.** GitHub's terms allow viewing and forking public repositories inside GitHub. That technical ability does not widen this license: a fork is for viewing and for proposing fixes to validit by pull request only.
+
+**5. Contributions.** External code contributions are not accepted. Anything You send anyway is licensed to validit on a perpetual, worldwide, royalty-free, irrevocable, sublicensable basis, and You represent that You may do so.
+
+**6. Trademarks.** No rights are granted in the validit name, logo or marks.
+
+**7. Ownership.** All rights not expressly granted are reserved to validit.
+
+**8. No warranty.** The Software is provided "as is", without warranty of any kind, to the maximum extent permitted by law. The API v1 is in closed preview and may change.
+
+**9. Limitation of liability.** To the maximum extent permitted by law, validit is not liable for indirect damages, lost profits or data loss arising from use of the Software. Nothing here limits liability that cannot be limited by law.
+
+**10. Term.** This license lasts until terminated. It ends automatically if You breach any clause or if Your agreement with the Platform ends. Upon termination You must stop using the Software and delete all copies. Sections 3 to 11 survive termination.
+
+**11. Governing law.** Brazilian law governs. Venue: the courts of validit's seat, subject to mandatory consumer venue rules.
+
+**12. Contact.** To request permission for anything restricted here: admin@validit.io.
