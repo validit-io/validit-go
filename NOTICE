@@ -1,14 +1,14 @@
 SDK Go da validit
-Copyright 2026 Cadu Bezerra (@ocadubezerra). Todos os direitos reservados.
+Copyright 2026 Cadu Bezerra (@ocadubezerra).
 
-Licença: veja o arquivo LICENSE (validit Use License 1.0, código disponível, não aberto).
+Licença do código deste SDK: MIT, no arquivo LICENSE.
 Titular: Cadu Bezerra (@ocadubezerra).
 
 O nome, o logotipo e a marca validit não são licenciados por este repositório.
 
 Histórico de licença: as primeiras cópias públicas deste repositório, obtidas até 01/12/2026,
 foram distribuídas sob a licença Apache-2.0. Quem obteve essas cópias mantém os direitos
-que aquela licença deu sobre elas. As versões publicadas a partir de 01/12/2026 seguem
-exclusivamente o arquivo LICENSE.
+que aquela licença deu sobre elas. As cópias obtidas entre 01/12/2026 e a versão 0.1.0
+seguem a validit Use License 1.0. A partir da versão 0.1.0 vale o arquivo LICENSE.
 
 Componentes de terceiros, quando houver, seguem as próprias licenças.

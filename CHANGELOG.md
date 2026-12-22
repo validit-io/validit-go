@@ -1,6 +1,6 @@
 # Alterações
 
-## 0.1.0 (sem versão marcada)
+## 0.1.0
 
 - Cliente inicial de verificações, fluxos e sandbox, com verificação de assinatura de webhook.
 - Restrições de transporte para proteger credenciais.
