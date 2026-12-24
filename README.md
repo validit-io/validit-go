@@ -20,7 +20,7 @@
 </p>
 
 > [!NOTE]
-> A API v1 está em **prévia fechada** e a versão deste módulo é 0.x: nomes e campos ainda podem mudar. O acesso ao sandbox é liberado pelo time em [fale conosco](https://validit.io/contato/).
+> O cadastro é aberto e o sandbox é grátis: [crie a sua conta](https://console.validit.io/cadastro) e uma chave `sk_test_`. A API v1 está em prévia: nomes e campos ainda podem mudar.
 
 ## Instalar
 

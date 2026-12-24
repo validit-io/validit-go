@@ -16,7 +16,7 @@ import (
 )
 
 // Version é a versão deste SDK, enviada no User-Agent.
-const Version = "0.1.0"
+const Version = "0.1.1"
 
 // DefaultBaseURL é o endereço da API; sandbox e produção usam o mesmo host, e o prefixo da chave escolhe o ambiente.
 const DefaultBaseURL = "https://api.validit.io"

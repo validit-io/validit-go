@@ -43,4 +43,4 @@ Quem segue estas regras e age de boa-fé não sofrerá ação do titular da vali
 
 ## Versões que recebem correção
 
-Somente a versão da branch `main`. A API v1 está em prévia fechada e ainda não há versão marcada.
+A versão mais nova marcada com etiqueta.

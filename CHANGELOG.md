@@ -1,5 +1,9 @@
 # Alterações
 
+## 0.1.1
+
+- Documentação: o cadastro é aberto e o sandbox é grátis. Nada muda no código que você chama.
+
 ## 0.1.0
 
 - Cliente inicial de verificações, fluxos e sandbox, com verificação de assinatura de webhook.
